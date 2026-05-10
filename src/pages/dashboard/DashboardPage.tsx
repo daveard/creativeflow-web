@@ -169,7 +169,7 @@ export function DashboardPage() {
                 <Clock size={18} className="text-primary" />
                 <span>Task Hari Ini</span>
               </div>
-              <Badge variant="primary" className="px-2.5 py-0.5">{stats?.my_tasks_today?.length || 0}</Badge>
+              <Badge variant="info" className="px-2.5 py-0.5">{stats?.my_tasks_today?.length || 0}</Badge>
             </div>
             <div className="divide-y divide-gray-100 max-h-[400px] overflow-y-auto">
               {stats?.my_tasks_today && stats.my_tasks_today.length > 0 ? (
