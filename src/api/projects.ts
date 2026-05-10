@@ -42,4 +42,9 @@ export const projectApi = {
     const response = await axiosClient.patch<{ data: Project }>(`/v1/projects/${id}/restore`);
     return response.data.data;
   },
+
+  generateAiBrief: async (id: string): Promise<string> => {
+    const response = await axiosClient.post<{ brief: string }>(`/v1/projects/${id}/ai-brief`);
+    return response.data.brief;
+  },
 };

@@ -42,6 +42,19 @@ export interface Project {
   client?: Client;
   title: string;
   description?: string;
+  brand_kit?: {
+    colors?: string[];
+    fonts?: {
+      title?: string;
+      body?: string;
+    };
+    assets?: {
+      logo_url?: string;
+      brand_guidelines_url?: string;
+      notes?: string;
+    };
+  };
+  creative_brief?: string;
   budget: number;
   status: ProjectStatus;
   priority?: 'low' | 'medium' | 'high' | 'urgent';
